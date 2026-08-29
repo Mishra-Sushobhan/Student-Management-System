@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "508843285257",
+    "firebase_url": "https://studentmanagement-a5780-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "studentmanagement-a5780",
+    "storage_bucket": "studentmanagement-a5780.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508843285257:android:a80e48181f1b6aeaafd1d8",
+        "android_client_info": {
+          "package_name": "com.example.studentmanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5iV3cLmgF1t3u4TCC--Eutm02QU37AK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508843285257:android:0aebd5ac80cbef71afd1d8",
+        "android_client_info": {
+          "package_name": "com.example.studentmanagementsysytem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5iV3cLmgF1t3u4TCC--Eutm02QU37AK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

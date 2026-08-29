@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:label="@string/SMS"
+        android:theme="@style/Theme.StudentManagementSystem">
+
+        <!-- Activities -->
+        <activity android:name=".activities.TeacherDashboardActivity" />
+        <activity android:name=".activities.StudentDashboardActivity" />
+        <activity android:name=".activities.StudentAttendanceActivity" />
+        <activity android:name=".activities.NotificationActivity" />
+        <activity android:name=".activities.StudentProfileActivity" />
+        <activity android:name=".activities.AddUserActivity" />
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.ResultActivity" />
+        <activity android:name=".activities.AdminDashboardActivity" />
+        <activity android:name=".activities.AddStudentActivity" />
+        <activity android:name=".activities.SelectClassActivity"/>
+        <activity android:name=".activities.MarkAttendanceActivity"/>
+        <activity android:name=".activities.MarksActivity"/>
+        <activity android:name=".activities.StudentNotificationActivity"/>
+        <activity android:name=".activities.ViewResultActivity"/>
+        <activity android:name=".activities.ViewAttendanceActivity"/>
+        <activity android:name=".activities.AdminStudentsActivity" />
+        <activity android:name=".activities.TeacherViewStudentsActivity"/>
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

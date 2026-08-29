@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0F2F"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/header_bg"
+            android:padding="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Welcome back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/studentName"
+                android:text="Student Name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+
+            <!-- 🔥 NEW -->
+            <TextView
+                android:id="@+id/studentInfo"
+                android:text="Roll No | Class"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#DDFFFFFF"/>
+        </LinearLayout>
+
+        <!-- QUICK ACCESS -->
+        <TextView
+            android:text="Quick Access"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:paddingTop="16dp"/>
+
+        <!-- GRID -->
+        <GridLayout
+            android:columnCount="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- PROFILE -->
+            <LinearLayout
+                android:id="@+id/profile"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/card_bg1"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="My Profile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- NOTIFICATIONS -->
+            <LinearLayout
+                android:id="@+id/viewNotification"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/card_bg2"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="Notifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- RESULT -->
+            <LinearLayout
+                android:id="@+id/viewResult"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/card_bg3"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="View Result"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+            <!-- ATTENDANCE -->
+            <LinearLayout
+                android:id="@+id/viewAttendance"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/card_bg4"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="Attendance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"/>
+            </LinearLayout>
+
+        </GridLayout>
+
+        <!-- LOGOUT BUTTON -->
+        <LinearLayout
+            android:id="@+id/logout"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:background="#FF4B5C"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <TextView
+                android:text="Logout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"/>
+        </LinearLayout>
+
+        <!-- UPCOMING -->
+        <TextView
+            android:text="Upcoming"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:paddingTop="16dp"/>
+
+        <LinearLayout
+            android:background="#1E254F"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Data Structures Mid-Sem&#10;10:00 AM"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

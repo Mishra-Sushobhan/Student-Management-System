@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="SMS">Student Management System</string>
+
+    <string-array name="roles">
+        <item>Teacher</item>
+    </string-array>
+
+</resources>
